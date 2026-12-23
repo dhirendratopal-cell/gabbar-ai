@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#0b1020;color:#eef2ff;line-height:1.5}
+header{position:sticky;top:0;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem clamp(1rem,4vw,3rem);background:#111936;border-bottom:1px solid #2a3766;z-index:2}
+header strong{font-size:1.25rem;letter-spacing:.08em}header span{display:block;color:#aeb9dd;font-size:.85rem}
+main{width:min(1100px,100%);margin:auto;padding:clamp(1rem,4vw,3rem);display:grid;gap:1rem}
+.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.5rem 0}.hero p{color:#c7d0f2;max-width:760px}
+.card{background:#141d3d;border:1px solid #2a3766;border-radius:18px;padding:clamp(1rem,3vw,1.5rem)}
+label{display:grid;gap:.35rem;margin:.8rem 0;font-weight:650}input,textarea{width:100%;padding:.85rem;border-radius:12px;border:1px solid #46558f;background:#0d1430;color:#fff;font:inherit}
+button{min-height:48px;padding:.8rem 1.1rem;border:0;border-radius:12px;background:#f5c542;color:#171200;font-weight:800;cursor:pointer}
+button.secondary{background:#26335f;color:#fff}.row{display:flex;flex-wrap:wrap;gap:.7rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 1rem}
+.badge{display:inline-block;padding:.35rem .7rem;border:1px solid #f5c542;border-radius:999px;color:#f5c542!important}
+.task{border-left:4px solid #f5c542;background:#0d1430;padding:.8rem;margin:.6rem 0;border-radius:10px}.muted{color:#aeb9dd}footer{text-align:center;color:#aeb9dd;padding:2rem 1rem}
+@media(max-width:640px){header{align-items:flex-start}button{flex:1}.row button{width:100%}}

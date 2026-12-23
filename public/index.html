@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GABBAR AI Organisation</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div><strong>GABBAR AI</strong><span>Autonomous AI Organisation</span></div><div id="session"></div></header>
+<main>
+<section class="hero">
+<h1>Submit a project. Get an AI brief and department task plan.</h1>
+<p>Research, product, marketing, sales, customer success and operations — only relevant departments are assigned. Spending, publishing and external messages stay behind founder approval.</p>
+<p id="mode" class="badge">Loading…</p>
+</section>
+<section id="auth" class="card">
+<h2>Login / Sign up</h2>
+<label>Email <input id="email" type="email" autocomplete="email"></label>
+<label>Password <input id="password" type="password" autocomplete="current-password"></label>
+<div class="row"><button id="login">Login</button><button id="signup" class="secondary">Sign up</button><button id="logout" class="secondary">Logout</button></div>
+<p id="authStatus" role="status"></p>
+</section>
+<section class="card">
+<h2>New project</h2>
+<form id="projectForm">
+<label>Title * <input name="title" required minlength="3" placeholder="ESG Professional Toolkit launch"></label>
+<label>Objective * <textarea name="objective" required minlength="10" rows="3" placeholder="What outcome must this project produce?"></textarea></label>
+<label>Scope <textarea name="scope" rows="3"></textarea></label>
+<div class="grid">
+<label>Audience / market <input name="audience"></label>
+<label>Deadline <input name="deadline" type="date"></label>
+<label>Budget <input name="budget" value="₹0"></label>
+<label>Deliverable format <input name="format" placeholder="Report, dashboard, website…"></label>
+</div>
+<label>Constraints <textarea name="constraints" rows="2"></textarea></label>
+<label>Success criteria <textarea name="successCriteria" rows="2"></textarea></label>
+<button type="submit">Generate brief + task plan</button>
+<p id="status" role="status"></p>
+</form>
+</section>
+<section id="result" class="card" hidden></section>
+<section class="card"><h2>Your projects</h2><button id="refresh" class="secondary">Refresh</button><div id="projects"></div></section>
+</main>
+<footer>Zero-cost-first deployment. No payment, publishing or external sending without founder approval.</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
