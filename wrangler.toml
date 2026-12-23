@@ -1,0 +1,11 @@
+name = "gabbar-ai"
+compatibility_date = "2026-12-23"
+pages_build_output_dir = "public"
+
+[vars]
+MOCK_MODE = "false"
+AI_PROVIDER = "gemini"
+GEMINI_MODEL = "gemini-2.5-flash"
+DAILY_AI_LIMIT = "5"
+# Secrets (set in Cloudflare dashboard, never here):
+# GEMINI_API_KEY, SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY
